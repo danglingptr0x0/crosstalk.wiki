@@ -1,1 +1,1 @@
-Welcome to the crosstalk wiki!
+[FAQ](FAQ)
